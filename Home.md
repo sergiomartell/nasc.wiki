@@ -1,4 +1,7 @@
+<div align="center">
+![NASC Icon](https://github.com/sergiomartell/nasc/raw/master/images/nascIcon.png)
 # Natural Asset Smart Contract (NASC) Initiative
+</div>
 
 Orbis42, a climate tech startup dedicated to creating digital infrastructure for comprehensive ecosystem services markets, is stewarding this initiative. Our goal is to establish a new standard for incorporating, documenting, and funding conservation, regeneration, and restoration of natural ecosystems.
 
