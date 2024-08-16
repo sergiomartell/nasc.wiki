@@ -2,8 +2,8 @@
 
 Orbis42, a climate tech startup dedicated to creating digital infrastructure for comprehensive ecosystem services markets, is stewarding this initiative. Our goal is to establish a new standard for incorporating, documenting, and funding conservation, regeneration, and restoration of natural ecosystems.
 
-We welcome your participation in this evolving project. Please consider the following guidelines:
-
+We welcome your participation in this evolving project. Please consider the following:
+# Guidelines
 
 1. **Respect for Ideas and Methodologies**: While we encourage debate, our primary focus is on methods to capture, attest, and verify data for incorporation as natural capital. We aim to be inclusive of diverse data sources to enable thorough assessment.
 
