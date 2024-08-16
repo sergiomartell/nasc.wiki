@@ -1,5 +1,5 @@
 
-![NASC Icon](https://github.com/sergiomartell/nasc/raw/master/images/nascIcon.png)
+![NASC Icon](https://github.com/sergiomartell/nasc/raw/master/images/nascIconSmall.png)
 # Natural Asset Smart Contract (NASC) Initiative
 
 
